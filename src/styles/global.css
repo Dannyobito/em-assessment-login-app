@@ -1,0 +1,88 @@
+@font-face {
+  font-family: "Martian Grotesk";
+  src: url("../assets/font/MartianGrotesk-2dacc2909a1a89f145bc4bea71793d7f.woff2")
+    format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+@media (max-width: 75em) {
+  html {
+    font-size: 56.25%;
+  }
+}
+
+@media (max-width: 56.25em) {
+  html {
+    font-size: 50%;
+  }
+}
+
+body {
+  font-family:
+    "Martian Grotesk",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  --color-bg: #fef6ef;
+  --color-surface: #fce2ce;
+  --color-primary: #c3824e;
+  --color-accent: #7a8020;
+  --color-text-primary: #553922;
+  --color-text-secondary: #7a8020;
+  --color-input-bg: transparent;
+  --color-input-border: #e8e8e8;
+  --color-error: #b91c1c;
+  --color-disabled: #d1d5db;
+}
+
+html[data-theme="dark"] {
+  --color-bg: #1a1614;
+  --color-surface: #2d2521;
+  --color-primary: #d4935f;
+  --color-accent: #b8c13a;
+  --color-text-primary: #f5e6d3;
+  --color-text-secondary: #b8c13a;
+  --color-input-bg: transparent;
+  --color-input-border: #524740;
+  --color-error: #ef4444;
+  --color-disabled: #6b7280;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
